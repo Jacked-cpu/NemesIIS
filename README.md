@@ -177,8 +177,6 @@ Public exploit material exists and is the reason exploitation scaled within a da
 - Multiple GitHub repositories appeared within 24 hours; PenTestIT reports 17 of 19 public repos reach the vulnerable condition against the stock carrier page.
 - Live attack traffic often sends **no** `User-Agent`, while four public tools share one, so detection rules copied from PoC headers miss real attacks.
 
-This document deliberately stops at mechanism and detection. A turnkey chain is omitted because the vulnerability is under active mass exploitation. Reproduce only in an isolated lab you control, using the public writeups as the source.
-
 ## Files
 
 | Path | Purpose |
